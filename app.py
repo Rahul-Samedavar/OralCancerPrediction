@@ -21,7 +21,7 @@ app.add_middleware(
 
 weights_path = hf_hub_download(
     repo_id="Rahul-Samedavar/OralCancer_Predictor",
-    filename="weights.h5",
+    filename="model.weights.h5",
 )
 
 # Load model
