@@ -1,0 +1,9 @@
+tensorflow
+numpy
+fastapi
+uvicorn
+pillow
+flask_cors
+huggingface
+python-multipart
+huggingface_hub
